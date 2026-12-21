@@ -23,7 +23,7 @@
 - State Autonomous Educational Institution of the city of Moscow "School No. 548", 2009-2020.
 
 ### Contacts:
-- Email: kataeffg@yandex.ru
+- Email: loisakilla@gmail.com
 - Telegram: @loisakilla
 
 
