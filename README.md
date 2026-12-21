@@ -9,7 +9,7 @@
 
 
 ### Currently:
-- PhD student at Moscow University of Finance and Law (MFUA), Mathematical, Statistical and Instrumental Methods in Economics, since 2026.
+- Based in Belgrade
 
 ### Experience:
 - Frontend developer at NanoHire, 10/2025 - 09/2026.
