@@ -17,7 +17,7 @@
 - Freelance frontend developer, 06/2023 - 03/2024.
 
 ### Education:
-- Moscow University of Finance and Law (MFUA), PhD program, 2026 - present.
+- Moscow University of Finance and Law (MFUA), PhD program, 2026 - present (Remote).
 - Russian Presidential Academy of National Economy and Public Administration, Faculty of Economics, Mathematics and Information Technology, Master's degree with honors in Digital Technologies in the Economy, 2024-2026.
 - Bauman Moscow State Technical University, Faculty of Robotics and Complex Automation, Bachelor's degree CAD/CAM Software Engineering, 2020-2024.
 - State Autonomous Educational Institution of the city of Moscow "School No. 548", 2009-2020.
