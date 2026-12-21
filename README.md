@@ -5,7 +5,7 @@
   <img src="https://media.giphy.com/media/YQitE4YNQNahy/giphy-downsized-large.gif" width="100"/>
 </div>
 
-<p align="center">Frontend developer from Moscow. React, TypeScript, Next.js. I like real-time interfaces and design systems.</p>
+<p align="center">Frontend developer. React, TypeScript, Next.js. I like real-time interfaces and design systems.</p>
 
 
 ### Currently:
